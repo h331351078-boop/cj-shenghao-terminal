@@ -1162,7 +1162,7 @@ html[data-surface="phone"].theme-purple .phone{color-scheme:dark}
               if (!C || !o.nativeReady || o.busy) return;
               a.disabled = !0, await C.submit(y), z();
             } else {
-              if (M === 0 && (!y.name.trim() || y.age < 18 || !Number.isInteger(y.age))) throw Error("INVALID_TEXT");
+              if (M === 0 && (!y.name.trim() || y.age < 13 || !Number.isInteger(y.age))) throw Error("INVALID_TEXT");
               M === 2 ? (Ne(y), W = !0) : M++, q(), z();
             }
             break;
